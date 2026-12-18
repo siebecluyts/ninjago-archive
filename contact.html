@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Ninjago Archive - Contact</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body> 
+        <header>
+            <h1>Ninjago Archive</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="seasons.html">Seasons</a></li>
+                    <li><a href="books.html">Books</a></li>
+                    <li><a href="transcripts.html">Transcripts</a></li>
+                    <li><a href="about.html">About</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <h2>Contact Us</h2>
+            <p>If you have any questions, feedback, or would like to contribute to the Ninjago Archive, please feel free to reach out to us!</p>
+            <form action="https://formsubmit.co/debendevanzelem@gmail.com" method="POST" enctype="multipart/form-data">
+                <label for="fname">Name:</label><br>
+                <input type="text" name="name" required>
+                <label for="femail">Email:</label><br>
+                <input type="email" name="email" required>
+                <label for="fmessage">Message:</label><br>
+                <textarea name="message" rows="5" required></textarea>
+                <label for="fattachment">Media (optional):</label><br>
+                <input type="file" name="attachment" accept="image/png, image/jpeg">
+                <input type="hidden" name="_next" value="https://siebecluyts.github.io/ninjago-archive/">
+                <button type="submit">Send</button>
+            </form>
+            <p>By uploading an attachment, you agree to share it with the Ninjago Archive team.</p>
+        </main>
+    </body>
+</html>
